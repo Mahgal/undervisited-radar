@@ -225,3 +225,5 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
+# Rebuilt under sealed recording for the strict-transcripts submission (2026-12-05, all author files).

@@ -64,3 +64,5 @@ sealed `makefun record` recordings, so the parent should follow the
 kit's record/submit flow with a current kit (the kit copy used here
 reported level 120 against the site's 121). Submit before
 2026-12-06T20:00:00Z; at most 5 submissions a day, last one counts.
+
+Rebuilt under sealed recording, 2026-12-05.

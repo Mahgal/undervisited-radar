@@ -14,3 +14,5 @@ projections, favorites share, session length, single-day-spike penalty,
 launch age, and platform drift from established games. Picks clear a
 probability threshold that rises in a week drifting down hard, so a week
 where nothing breaks out gets an empty list. Deterministic, no network.
+
+Rebuilt under sealed recording, 2026-12-05.
